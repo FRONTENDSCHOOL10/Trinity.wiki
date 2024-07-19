@@ -50,7 +50,19 @@
 
 <h3 align="center">Tech Stack</h3>
 <p align="center">
-- **FRONTEND**: HTML, Sass, Javascript, Swiper.js<br>
-- **BACKEND**: pocketBase<br>
-- **Version Control**: Git, GitHub
+##  🛠️TECH STACK🛠️
+
+### 🌐FRONTEND🌐
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
+![JavaScript](https://img.shields.io/badge/Javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Swiper.js](https://img.shields.io/badge/Swiper.js-6332F6?style=for-the-badge&logo=swiper&logoColor=white)
+
+### 📦BACKEND📦
+![PocketBase](https://img.shields.io/badge/pocketBase-3b5998?style=for-the-badge&logoColor=white)
+
+### 🔧Version Control🔧
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
 </p>
