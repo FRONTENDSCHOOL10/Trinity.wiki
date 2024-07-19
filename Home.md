@@ -50,7 +50,7 @@
 
 <h3 align="center">Tech Stack</h3>
 <p align="center">
-- **프론트엔드**: HTML, Sass, Javascript, Swiper.js<br>
-- **백엔드**: pocketBase<br>
-- **버전 관리**: Git, GitHub
+- **FRONTEND**: HTML, Sass, Javascript, Swiper.js<br>
+- **BACKEND**: pocketBase<br>
+- **Version Control**: Git, GitHub
 </p>
