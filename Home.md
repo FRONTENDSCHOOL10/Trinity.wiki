@@ -51,7 +51,7 @@
   </tr>
 </table>
 
-<h3 align="center">🛠️ Tech Stack 🛠️</h3><br/><br/><br/>
+<h3 align="center">🛠️ Tech Stack 🛠️</h3><br/><br/>
 
 <p align="center">
   <b>🌐 FRONTEND 🌐</b><br/><br/>
