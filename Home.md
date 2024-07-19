@@ -1,8 +1,7 @@
  <div align="center">
 
-![image](https://github.com/user-attachments/assets/b5d53cf2-d8b5-4e66-aa54-b502eca686ec)
-</div>
-<hr/>
+# <h1 align="center">트포를 뽑기 위한 <em>삼위일체</em> 의 처절한 사투기</h1>
+<p align="center"> 멋쟁이 사자처럼 프론트엔드 스쿨 10기 Vanilla project 3조의 프로젝트 과정을 정리한 wiki 문서입니다.</p>
 
 <h3 align="center">✨ Team Trinity ✨</h3>
 <table align="center">
