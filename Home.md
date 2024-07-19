@@ -44,7 +44,7 @@
   </tr>
   <tr>
     <th style="text-align:center">프로젝트 목표</th>
-    <td style="text-align:center">어쩌구저쩌구 멋진말. 우리 진짜 열심히 했어요 등..</td>
+    <td style="text-align:center">#돌아만가자</td>
   </tr>
 </table>
 
