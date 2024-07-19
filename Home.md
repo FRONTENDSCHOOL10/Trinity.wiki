@@ -1,5 +1,7 @@
  <div align="center">
+
 ![header](https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&text=트포를%20뽑기%20위한%20%203위일체%20의%20처절한%20사투기&fontAlignY=31&fontSize=40&animation=blink&reversal=true&desc=Techit%20FES%2010기%20Vanilla%20project%203조의%20프로젝트%20과정을%20정리한%20wiki%20문서입니다.)
+
 </div>
 
 <hr/>
