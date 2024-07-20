@@ -1,5 +1,5 @@
 <p align="center">
-  <b>문서 작성 및 수정 날짜:</b> 2024.07.18 <br>
+  <b>문서 작성 및 수정 날짜:</b> 2024.07.19 <br>
   <b>작성자:</b> Team Trinity <br>
   <b>기여자:</b> 이진용, 황선우, 유진, 윤나래 <br>
   <b>라이선스:</b> MIT License <br>
