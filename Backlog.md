@@ -2,6 +2,13 @@
 
 <h2 align="center">역할 배분(백로그)</h3>
 
+
+![backlog](https://github.com/user-attachments/assets/1babcd44-c3e5-4b72-bdfa-6a7ad41e57fa)
+
+***
+
+<h3> 위 이미지 내용을 텍스트화 하여 아래에 첨부함.</h3>
+
 | ID | Page | Feature | Priority | Sprint-FE | 담당자 | Status | 비고 |
 |:--:|:----:|:-------:|:--------:|:---------:|:------:|:------:|:-----|
 | 1  | 페이지 전체 헤더 | logo, navigation을 통해 각 영역/페이지로 이동할 수 있다 | Must | 1 | [윤나래](https://github.com/yun-narae) | Complete | Ongoing |
