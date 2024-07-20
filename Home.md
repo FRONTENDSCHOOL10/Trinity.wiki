@@ -9,7 +9,7 @@
 
 ***
 
-<h2 align="center">✨ Team Trinity ✨</h3>
+<h2 align="center">✨ Team Trinity ✨</h2>
 <table align="center">
   <tr>
     <th style="text-align:center">Name</th>
@@ -38,10 +38,11 @@
   </tr>
 </table>
 
+***
 
-<h3 align="center"><img src="https://github.com/user-attachments/assets/b4c8e18e-1bde-4fcd-90df-7dd2f24c9a3b"/>   Project - TAING</h3>
+<h2 align="justify"><img src="https://github.com/user-attachments/assets/b4c8e18e-1bde-4fcd-90df-7dd2f24c9a3b"/>   Project - TAING</h2>
 
-<table align="center">
+<table align="justify">
   <tr>
     <th style="text-align:center">프로젝트 주제</th>
     <td style="text-align:center">국내 OTT 사이트 티빙을 클론 코딩 합니다.</td>
@@ -68,10 +69,11 @@
   </tr>
 </table>
 
-<h3 align="center">💠 기능 구현 범위 구조도💠</h3>
+<h3 align="justify">💠 기능 구현 범위 구조도💠</h3>
 
 ![image](https://github.com/user-attachments/assets/3663f302-e3c7-45d0-b9fd-f3b3dba2d360)
 
+***
 
 <h3 align="center">🛠️ Tech Stack 🛠️</h3>
 
