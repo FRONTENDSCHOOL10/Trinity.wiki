@@ -1,9 +1,15 @@
-# <h1 align="center">트포를 뽑기 위한 <em>삼위일체</em> 의 처절한 사투기</h1>
-<p align="center"> 멋쟁이 사자처럼 프론트엔드 스쿨 10기 Vanilla project 3조의 프로젝트 과정을 정리한 wiki 문서입니다.</p>
+<!-- 
+<h1 align="center">3위일체 위키 홈</p>
+-->
+<div align="center">
+  
+![header](https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&text=트포를%20뽑기%20위한%203위일체의%20처절한%20사투기&fontSize=40&fontAlignY=32&animation=blink&desc=Techit%20FES%2010기%20Vanilla%20project%203조의%20프로젝트%20과정을%20정리한%20wiki%20문서입니다.&textBg=false)
+
+</div>
 
 ***
 
-<h3 align="center">✨ Team Trinity ✨</h3>
+<h2 align="center">✨ Team Trinity ✨</h3>
 <table align="center">
   <tr>
     <th style="text-align:center">Name</th>
@@ -32,7 +38,9 @@
   </tr>
 </table>
 
-<h3 align="center">Project - TAING</h3>
+
+<h3 align="center"><img src="https://github.com/user-attachments/assets/b4c8e18e-1bde-4fcd-90df-7dd2f24c9a3b"/>   Project - TAING</h3>
+
 <table align="center">
   <tr>
     <th style="text-align:center">프로젝트 주제</th>
@@ -46,7 +54,24 @@
     <th style="text-align:center">프로젝트 목표</th>
     <td style="text-align:center">우리 진짜 열심히 했어요..</td>
   </tr>
+  <tr>
+    <th style="text-align:center">발표자료 URL</th>
+    <td style="text-align:center"><a href="https://docs.google.com/presentation/d/1Nlf8Il7alorWxafBNBC2euCla37QOO5O_VgWwgFUpeU/edit?usp=sharing">https://docs.google.com/presentation/d/1Nlf8Il7alorWxafBNBC2euCla37QOO5O_VgWwgFUpeU/edit?usp=sharing</a></td>
+  </tr>
+  <tr>
+    <th style="text-align:center">배포 URL</th>
+    <td style="text-align:center"><a href="https://trinitytaing.netlify.app/">https://trinitytaing.netlify.app/</a></td>
+  </tr>
+  <tr>
+    <th style="text-align:center">테스트 ID/PW</th>
+    <td style="text-align:center">sample1 / sample1! , test1234 / testtest</td>
+  </tr>
 </table>
+
+<h3 align="center">💠 기능 구현 범위 구조도💠</h3>
+
+![image](https://github.com/user-attachments/assets/3663f302-e3c7-45d0-b9fd-f3b3dba2d360)
+
 
 <h3 align="center">🛠️ Tech Stack 🛠️</h3>
 
