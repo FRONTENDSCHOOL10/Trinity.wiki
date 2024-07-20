@@ -94,7 +94,7 @@
   <img src="https://img.shields.io/badge/Swiper.js-6332F6?style=for-the-badge&logo=swiper&logoColor=white">
   <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white"><br><br>
   <b>📦 BACKEND 📦</b><br>
-  <img src="https://img.shields.io/badge/pocketBase-3b5998?style=for-the-badge&logoColor=white"><br><br>
+  <img src="https://img.shields.io/badge/PocketBase-3b5998?style=for-the-badge&logo=pocketbase&logoColor=white"><br><br>
   <b>🔧 Version Control 🔧</b><br>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
