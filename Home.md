@@ -9,7 +9,8 @@
 
 ***
 
-<h2 align="center">✨ Team Trinity ✨</h2>
+
+<h2 align="center">✨ <img src ="https://github.com/user-attachments/assets/8bd40f8d-edba-4fdb-bdaa-21ec35653f2f"/> Team Trinity ✨</h2>
 <table align="center">
   <tr>
     <th style="text-align:center">Name</th>
@@ -41,8 +42,12 @@
 ***
 
 <h2 align="justify"><img src="https://github.com/user-attachments/assets/b4c8e18e-1bde-4fcd-90df-7dd2f24c9a3b"/>   Project - TAING</h2>
+<br/>
 
-<table align="justify">
+<div align="center"><img src = "https://github.com/user-attachments/assets/4db712a0-fe45-463e-b9b1-4868571da80d"/></div>
+<br/>
+
+<table align="center">
   <tr>
     <th style="text-align:center">프로젝트 주제</th>
     <td style="text-align:center">국내 OTT 사이트 티빙을 클론 코딩 합니다.</td>
@@ -69,9 +74,13 @@
   </tr>
 </table>
 
+<br/>
+
+
 <h3 align="justify">💠 기능 구현 범위 구조도💠</h3>
 
 ![image](https://github.com/user-attachments/assets/3663f302-e3c7-45d0-b9fd-f3b3dba2d360)
+<br/><br/>
 
 ***
 
